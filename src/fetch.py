@@ -14,3 +14,4 @@ def fetch_entries(feed_urls: Dict[str, str]) -> List[Dict]:
                 "published": getattr(e, "published", "") or getattr(e, "updated", ""),
             })
     return items
+# BUG SIMULADO: algumas entradas sem "published" quebram ordenação depois
