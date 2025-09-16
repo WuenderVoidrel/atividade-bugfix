@@ -23,3 +23,4 @@ def dedupe(items: List[Dict]) -> List[Dict]:
         if key in seen: continue
         seen.add(key); out.append(it)
     return out
+# TEST: entradas com mesmo titulo mas links diferentes devem permanecer
