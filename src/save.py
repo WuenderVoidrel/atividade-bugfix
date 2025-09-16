@@ -11,3 +11,4 @@ def save_json(items: List[Dict], path: str):
     fields = ["source", "title", "link", "published", "summary"]
     with open(path, "w", encoding="utf-8") as f:
         json.dump([{k: it.get(k,"") for k in fields} for it in items], f, ensure_ascii=False, indent=2)
+# BUG: acentos podem quebrar se encoding não for utf-8 newline correto
